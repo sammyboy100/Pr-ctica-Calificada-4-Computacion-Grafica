@@ -7,6 +7,14 @@ la cámara a una **ficha** (imagen marcador), la obra aparece en 3D sobre ella, 
 información ampliada y un minijuego. Funciona en el navegador del celular o de la laptop, sin
 instalar ninguna app.
 
+### Integrantes
+| Integrante | Código |
+|---|---|
+| Erick Daniel Ortega Morán | 20210209H |
+| Sergio Sebastián Ninasivincha Ore | 20232692C |
+| Isaac Antonio Martel Balvín | 20231462D |
+| Gabriel Arturo Rincón Miranda | 20231285E |
+
 Basado en [WebXR-demo3](https://github.com/PeterTXS09/WebXR-demo3) (Flask + MindAR + Three.js).
 
 ---
@@ -159,6 +167,7 @@ static/
     targets/museo.mind   marcadores compilados para MindAR
   libs/                  MindAR y Three.js (del repositorio base)
 herramientas/            scripts para regenerar fichas, recortes, modelos y marcadores
+presentacion/            presentación en Manim (HTML, PPTX, PDF y código fuente)
 ```
 
 ---
