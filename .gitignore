@@ -1,4 +1,7 @@
 herramientas/node_modules/
 __pycache__/
 .DS_Store
+.venv/
 fotos-para-tripo/
+*.pyc
+.vscode/

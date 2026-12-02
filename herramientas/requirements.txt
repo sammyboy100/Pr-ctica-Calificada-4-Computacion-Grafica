@@ -1,0 +1,8 @@
+# Solo para regenerar recursos (fichas, recortes, modelos). Para ejecutar el museo basta con ../requirements.txt
+Pillow>=10
+numpy>=1.24
+pillow-heif>=0.16      # fotos .HEIC de iPhone
+rembg[cpu]>=2.0.50     # recortar_fotos.py (quitar fondo)
+trimesh>=4.0           # preparar_modelo.py
+scipy>=1.10            # preparar_modelo.py
+fast-simplification>=0.1.7  # preparar_modelo.py (reducir caras)

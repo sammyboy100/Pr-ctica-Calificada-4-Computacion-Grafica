@@ -29,7 +29,11 @@
     "foto": "/static/assets/fotos-piezas/guzman-sin-titulo.png",
     "marcador": "/static/assets/marcadores/pieza-01.png",
     "altura": 1.2,
-    "montaje": "mesa"
+    "montaje": "mesa",
+    "ficha": {
+      "titulo": "Sin título",
+      "subtitulo": "Alberto Guzmán"
+    }
   },
   {
     "id": "yawar",
@@ -61,7 +65,11 @@
     "marcador": "/static/assets/marcadores/pieza-02.png",
     "altura": 1.0,
     "montaje": "mesa",
-    "modelo": "/static/assets/models/yawar-fiesta/yawar-fiesta.glb"
+    "modelo": "/static/assets/models/yawar-fiesta/yawar-fiesta.glb",
+    "ficha": {
+      "titulo": "Yawar fiesta",
+      "subtitulo": "Víctor Delfín"
+    }
   },
   {
     "id": "tola",
@@ -93,7 +101,11 @@
     "marcador": "/static/assets/marcadores/pieza-03.png",
     "altura": 1.1,
     "montaje": "mesa",
-    "modelo": "/static/assets/models/guardian-del-tiempo/guardian-del-tiempo.glb"
+    "modelo": "/static/assets/models/guardian-del-tiempo/guardian-del-tiempo.glb",
+    "ficha": {
+      "titulo": "El guardián del tiempo",
+      "subtitulo": "José Tola de Habich"
+    }
   },
   {
     "id": "cantaro",
@@ -125,7 +137,11 @@
     "marcador": "/static/assets/marcadores/pieza-04.png",
     "altura": 1.0,
     "montaje": "mesa",
-    "modelo": "/static/assets/models/cantaro-chancay/cantaro-chancay.glb"
+    "modelo": "/static/assets/models/cantaro-chancay/cantaro-chancay.glb",
+    "ficha": {
+      "titulo": "Cántaro",
+      "subtitulo": "Chancay"
+    }
   },
   {
     "id": "cuchimilco1",
@@ -157,7 +173,11 @@
     "marcador": "/static/assets/marcadores/pieza-05.png",
     "altura": 0.9,
     "montaje": "mesa",
-    "modelo": "/static/assets/models/cuchimilco-claro/cuchimilco-claro.glb"
+    "modelo": "/static/assets/models/cuchimilco-claro/cuchimilco-claro.glb",
+    "ficha": {
+      "titulo": "Cuchimilco",
+      "subtitulo": "Chancay"
+    }
   },
   {
     "id": "cuchimilco2",
@@ -189,7 +209,11 @@
     "marcador": "/static/assets/marcadores/pieza-06.png",
     "altura": 1.1,
     "montaje": "mesa",
-    "modelo": "/static/assets/models/cuchimilco-oscuro/cuchimilco-oscuro.glb"
+    "modelo": "/static/assets/models/cuchimilco-oscuro/cuchimilco-oscuro.glb",
+    "ficha": {
+      "titulo": "Cuchimilco",
+      "subtitulo": "Chancay"
+    }
   },
   {
     "id": "reloj",
@@ -221,7 +245,11 @@
     "marcador": "/static/assets/marcadores/pieza-07.png",
     "altura": 1.3,
     "montaje": "mesa",
-    "modelo": "/static/assets/models/reloj-de-pie/reloj-de-pie.glb"
+    "modelo": "/static/assets/models/reloj-de-pie/reloj-de-pie.glb",
+    "ficha": {
+      "titulo": "Reloj de pie con péndulo",
+      "subtitulo": "Gebr. Eppner, Berlín"
+    }
   },
   {
     "id": "telefono",
@@ -254,7 +282,11 @@
     "altura": 0.9,
     "montaje": "mesa",
     "modelo": "/static/assets/models/telefono-ericsson/telefono-ericsson.glb",
-    "giro": -90
+    "giro": -90,
+    "ficha": {
+      "titulo": "Teléfono",
+      "subtitulo": "Ericsson"
+    }
   },
   {
     "id": "habich",
@@ -285,6 +317,10 @@
     "foto": "/static/assets/fotos-piezas/retrato-habich.jpg",
     "marcador": "/static/assets/marcadores/pieza-09.png",
     "altura": 1.1,
-    "montaje": "mesa"
+    "montaje": "mesa",
+    "ficha": {
+      "titulo": "Eduardo de Habich",
+      "subtitulo": "Luis Astete y Concha"
+    }
   }
 ]
