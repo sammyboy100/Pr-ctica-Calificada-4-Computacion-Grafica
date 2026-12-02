@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block titulo %}Ficha {{ '%02d' % n }} · Museo Virtual UNI{% endblock %}
+{% block clase %}modo-ficha{% endblock %}
+{% block cuerpo %}
+<main class="ficha-pantalla" id="pantalla">
+  <div class="ficha-marco">
+    <img id="img-ficha" src="/static/assets/marcadores/color/pieza-{{ '%02d' % n }}.png" alt="Ficha {{ n }}">
+  </div>
+  <nav class="ficha-nav" id="nav">
+    <a href="/ficha/{{ n - 1 if n > 1 else total }}" aria-label="Anterior">‹</a>
+    <button id="btn-color">B/N</button>
+    <button id="btn-full">Pantalla completa</button>
+    <a href="/marcadores" aria-label="Cerrar">✕</a>
+    <a href="/ficha/{{ n + 1 if n < total else 1 }}" aria-label="Siguiente">›</a>
+  </nav>
+</main>
+<script>
+  // Mantener la pantalla encendida mientras se muestra la ficha (si el navegador lo permite)
+  let lock = null;
+  async function despierta() { try { lock = await navigator.wakeLock.request('screen'); } catch (e) {} }
+  despierta();
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') despierta(); });
+  const img = document.getElementById('img-ficha');
+  document.getElementById('btn-color').onclick = (e) => {
+    const bn = img.src.includes('/color/');
+    img.src = img.src.replace(bn ? '/color/' : '/bn/', bn ? '/bn/' : '/color/');
+    e.target.textContent = bn ? 'Color' : 'B/N';
+  };
+  document.getElementById('btn-full').onclick = () => {
+    const el = document.documentElement;
+    (document.fullscreenElement ? document.exitFullscreen() : (el.requestFullscreen || el.webkitRequestFullscreen).call(el))?.catch?.(() => {});
+  };
+  // ocultar los controles tras unos segundos; tocar la pantalla los vuelve a mostrar
+  const nav = document.getElementById('nav');
+  let t; const mostrar = () => { nav.classList.remove('oculta'); clearTimeout(t); t = setTimeout(() => nav.classList.add('oculta'), 3000); };
+  document.getElementById('pantalla').addEventListener('pointerdown', mostrar); mostrar();
+</script>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block titulo %}Colección · Museo Virtual UNI{% endblock %}
+{% block cuerpo %}
+<header class="barra barra-compacta">
+  <a href="/" class="hud-btn" aria-label="Inicio">←</a>
+  <span class="sobretitulo">La colección</span>
+  <img src="{{ url_for('static', filename='img/logo-museo.png') }}" alt="" class="logo-museo logo-chico">
+</header>
+<main class="contenedor">
+  <h1>Explorar en 3D</h1>
+  <p class="lead">Elige una obra para girarla con el dedo o el mouse y conocer su historia.</p>
+  <div class="grilla-obras">
+    {% for p in piezas %}
+    <a class="tarjeta" href="/obra/{{ loop.index }}">
+      <div class="tarjeta-img"><img src="{{ p.foto }}" alt="{{ p.nombre }}" loading="lazy"></div>
+      <p class="sobretitulo">N.º {{ '%02d' % loop.index }} · {{ p.categoria }}</p>
+      <h3>{{ p.nombre }}</h3>
+      <p class="meta">{{ p.autor }}</p>
+      {% if p.tipo == 'modelo' %}<span class="chip">Modelo 3D</span>{% endif %}
+    </a>
+    {% endfor %}
+  </div>
+</main>
+{% endblock %}

@@ -1,0 +1,13 @@
+{
+  "name": "compilar-marcadores",
+  "private": true,
+  "type": "module",
+  "scripts": { "compilar": "node compilar.mjs" },
+  "dependencies": {
+    "canvas": "file:./canvas-stub",
+    "jpeg-js": "^0.4.4",
+    "mind-ar": "1.2.5",
+    "pngjs": "^7.0.0"
+  },
+  "overrides": { "canvas": "file:./canvas-stub" }
+}

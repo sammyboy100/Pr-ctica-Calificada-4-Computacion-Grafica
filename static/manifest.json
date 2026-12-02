@@ -1,0 +1,9 @@
+{
+  "name": "Museo Virtual UNI",
+  "short_name": "Museo UNI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [{ "src": "/static/img/logo-museo.png", "sizes": "447x447", "type": "image/png" }]
+}

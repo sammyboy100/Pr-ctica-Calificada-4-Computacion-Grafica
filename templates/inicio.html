@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block clase %}pagina inicio{% endblock %}
+{% block cuerpo %}
+<header class="barra">
+  <a class="marca" href="/">
+    <img src="{{ url_for('static', filename='img/logo-uni.png') }}" alt="UNI" class="logo-uni">
+    <span class="marca-texto">
+      <span class="sobretitulo">Universidad Nacional de Ingeniería</span>
+      <strong>Museo Virtual</strong>
+    </span>
+  </a>
+  <img src="{{ url_for('static', filename='img/logo-museo.png') }}" alt="Museo de Artes y Ciencias Eduardo de Habich" class="logo-museo">
+</header>
+
+<main class="portada">
+  <section class="hero">
+    <p class="sobretitulo">Museo de Artes y Ciencias «Eduardo de Habich»</p>
+    <h1>La colección de la UNI,<br><em>en tus manos</em>.</h1>
+    <p class="lead">Apunta la cámara a una ficha y la obra aparece sobre la mesa en realidad aumentada. Gírala, acércate y descubre su historia.</p>
+
+    <div class="acciones">
+      <a class="btn btn-primario" href="/ar">
+        <span class="btn-icono" aria-hidden="true">◎</span>
+        <span>Iniciar recorrido AR<small>Cámara + fichas</small></span>
+      </a>
+      <a class="btn btn-juego" href="/ar?modo=juego">
+        <span class="btn-icono" aria-hidden="true">✦</span>
+        <span>Limpia la obra<small>Minijuego · frota para restaurarla</small></span>
+      </a>
+      <a class="btn" href="/coleccion">
+        <span class="btn-icono" aria-hidden="true">⟳</span>
+        <span>Explorar en 3D<small>Sin cámara · gira con el dedo o el mouse</small></span>
+      </a>
+      <a class="btn" href="/marcadores">
+        <span class="btn-icono" aria-hidden="true">▦</span>
+        <span>Fichas para la demo<small>Imprimir o mostrar en otro celular</small></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="tira" aria-label="Obras de la colección">
+    <div class="tira-pista">
+      {% for p in piezas + piezas %}
+      <a class="tira-item" href="/obra/{{ loop.index0 % piezas|length + 1 }}" tabindex="{{ '0' if loop.index0 < piezas|length else '-1' }}">
+        <img src="{{ p.foto }}" alt="{{ p.nombre }}" loading="lazy">
+        <span>{{ p.nombre }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="cifras">
+    <div><strong>{{ piezas|length }}</strong><span>obras</span></div>
+    <div><strong>1876</strong><span>fundación de la UNI</span></div>
+    <div><strong>150</strong><span>años</span></div>
+  </section>
+
+  <section class="como">
+    <h2>¿Cómo funciona?</h2>
+    <ol>
+      <li><b>Consigue las fichas.</b> Imprímelas o ábrelas en otra pantalla desde <a href="/marcadores">Fichas para la demo</a>.</li>
+      <li><b>Abre el recorrido</b> y permite el uso de la cámara.</li>
+      <li><b>Apunta a una ficha:</b> la obra aparece sobre ella. Arrastra para girar, pellizca para acercar y toca la obra para saber más.</li>
+      <li><b>¿Quieres puntos?</b> En el minijuego cada obra aparece cubierta de polvo: frótala con el dedo hasta dejarla limpia y responde su pregunta.</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="pie">
+  <p>Proyecto académico · Computación Gráfica · Universidad Nacional de Ingeniería</p>
+  <p class="sutil">Realidad aumentada con MindAR + Three.js</p>
+</footer>
+{% endblock %}

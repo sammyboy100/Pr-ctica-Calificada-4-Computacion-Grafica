@@ -1,0 +1,290 @@
+[
+  {
+    "id": "guzman",
+    "nombre": "Sin título",
+    "autor": "Alberto Guzmán (Talara, Piura, 1927 – Francia, 2017)",
+    "anio": "",
+    "tecnica": "Bronce fundido y soldado · 185 × 33.8 cm",
+    "categoria": "Escultura moderna",
+    "descripcion": "Columna de cinco cuerpos esféricos superpuestos sobre un pedestal: un ejemplo del lenguaje abstracto con que Guzmán trabajó el metal.",
+    "autorBio": "Escultor formado en la Escuela Nacional de Bellas Artes de Lima. Ganó el Premio Nacional de Escultura en 1958 y en 1961 viajó becado a París, donde desarrolló casi toda su carrera. Su generación fue pionera en introducir la abstracción en el Perú.",
+    "curiosidades": [
+      "Era reconocido por su dominio poco común de la fundición y la soldadura de metales.",
+      "Tiene obra en la colección Peggy Guggenheim de Venecia.",
+      "Además de esculturas, diseñó joyas, muebles y escenografías de teatro."
+    ],
+    "pregunta": {
+      "texto": "¿En qué ciudad desarrolló Alberto Guzmán la mayor parte de su carrera?",
+      "opciones": [
+        "Madrid",
+        "París",
+        "Nueva York",
+        "Lima"
+      ],
+      "correcta": 1,
+      "explicacion": "Llegó a París en 1961 con una beca y se quedó allí, integrándose a la escena de la Escuela de París."
+    },
+    "tipo": "modelo",
+    "modelo": "/static/assets/models/escultura-uni/escultura.glb",
+    "foto": "/static/assets/fotos-piezas/guzman-sin-titulo.png",
+    "marcador": "/static/assets/marcadores/pieza-01.png",
+    "altura": 1.2,
+    "montaje": "mesa"
+  },
+  {
+    "id": "yawar",
+    "nombre": "Yawar fiesta",
+    "autor": "Víctor Delfín (Lobitos, Piura, 1927)",
+    "anio": "Siglo XX",
+    "tecnica": "Madera y metal fundido · Medidas variables",
+    "categoria": "Escultura moderna",
+    "descripcion": "Un cóndor de metal se aferra al lomo de un toro construido sobre un tronco. La obra recrea la fiesta andina del mismo nombre.",
+    "autorBio": "Pintor y escultor piurano, uno de los grandes del arte peruano contemporáneo. Es famoso por sus enormes aves y animales de metal soldado y por «El Beso», la escultura del Parque del Amor en Miraflores. Su casa-taller está en Barranco.",
+    "curiosidades": [
+      "«Yawar» significa «sangre» en quechua: Yawar Fiesta es la «fiesta de sangre».",
+      "En la fiesta, un cóndor se ata al lomo de un toro; se interpreta como el choque entre el mundo andino (cóndor) y el español (toro).",
+      "Para los incas el cóndor representaba el Hanan Pacha, el mundo de arriba."
+    ],
+    "pregunta": {
+      "texto": "¿Qué significa «yawar» en quechua?",
+      "opciones": [
+        "Cielo",
+        "Fuego",
+        "Sangre",
+        "Montaña"
+      ],
+      "correcta": 2,
+      "explicacion": "Yawar significa sangre; por eso la celebración se conoce como «fiesta de sangre»."
+    },
+    "tipo": "modelo",
+    "foto": "/static/assets/fotos-piezas/yawar-fiesta.png",
+    "marcador": "/static/assets/marcadores/pieza-02.png",
+    "altura": 1.0,
+    "montaje": "mesa",
+    "modelo": "/static/assets/models/yawar-fiesta/yawar-fiesta.glb"
+  },
+  {
+    "id": "tola",
+    "nombre": "El guardián del tiempo",
+    "autor": "José Tola de Habich (Lima, 1943 – 2019)",
+    "anio": "2011",
+    "tecnica": "Esmalte sobre MDF · 120 × 78 × 75 cm",
+    "categoria": "Escultura contemporánea",
+    "descripcion": "Figura sedente de colores intensos y rostro de máscara, con el universo de personajes fantásticos que caracteriza al autor.",
+    "autorBio": "Pintor y escultor limeño formado en la Real Academia de Bellas Artes de San Fernando, en Madrid. Conocido por «vivir entre monstruos», creó seres deformes y coloridos. Su obra está en el MALI y el Museo de Arte Contemporáneo de Lima.",
+    "curiosidades": [
+      "Pintaba de noche y con luz artificial, aunque su casa tenía vista al mar.",
+      "Participó en la intervención artística del cuchimilco, mascota de los Juegos Panamericanos Lima 2019.",
+      "Lleva el apellido Habich, como el fundador de la UNI."
+    ],
+    "pregunta": {
+      "texto": "José Tola intervino artísticamente una figura que fue mascota de Lima 2019. ¿Cuál?",
+      "opciones": [
+        "Un huaco retrato",
+        "Un cuchimilco",
+        "Una llama",
+        "Un cóndor"
+      ],
+      "correcta": 1,
+      "explicacion": "La mascota de los Panamericanos Lima 2019, Milco, se inspiró en los cuchimilcos Chancay, como los de este museo."
+    },
+    "tipo": "modelo",
+    "foto": "/static/assets/fotos-piezas/guardian-del-tiempo.png",
+    "marcador": "/static/assets/marcadores/pieza-03.png",
+    "altura": 1.1,
+    "montaje": "mesa",
+    "modelo": "/static/assets/models/guardian-del-tiempo/guardian-del-tiempo.glb"
+  },
+  {
+    "id": "cantaro",
+    "nombre": "Cántaro",
+    "autor": "Cultura Chancay",
+    "anio": "Intermedio tardío (1000 – 1476 d.C.)",
+    "tecnica": "Cerámica · 35 × 18 cm",
+    "categoria": "Arte prehispánico",
+    "descripcion": "Cántaro escultórico antropomorfo con cara gollete. Representa a un ser con pintura facial que sostiene un vaso a la altura del pecho.",
+    "autorBio": "Los Chancay ocuparon la costa central del Perú, entre los valles de Huaura y Lurín, aproximadamente entre los años 1000 y 1470. Vivían de la agricultura, la pesca y el comercio, y su centro estaba a unos 80 km al norte de Lima.",
+    "curiosidades": [
+      "Su cerámica es inconfundible: superficie áspera, sin pulir, pintada de negro sobre blanco.",
+      "Se han identificado cientos de formas distintas de cerámica Chancay.",
+      "Fueron conquistados primero por los Chimú y hacia 1450 por los incas."
+    ],
+    "pregunta": {
+      "texto": "¿Cuál es la técnica decorativa típica de la cerámica Chancay?",
+      "opciones": [
+        "Negro sobre blanco",
+        "Rojo sobre ocre",
+        "Esmaltado brillante",
+        "Pan de oro"
+      ],
+      "correcta": 0,
+      "explicacion": "Los Chancay pintaban trazos negros o marrones sobre un fondo blanco o crema, sin pulir la superficie."
+    },
+    "tipo": "modelo",
+    "foto": "/static/assets/fotos-piezas/cantaro-chancay.png",
+    "marcador": "/static/assets/marcadores/pieza-04.png",
+    "altura": 1.0,
+    "montaje": "mesa",
+    "modelo": "/static/assets/models/cantaro-chancay/cantaro-chancay.glb"
+  },
+  {
+    "id": "cuchimilco1",
+    "nombre": "Cuchimilco",
+    "autor": "Cultura Chancay",
+    "anio": "Intermedio tardío (1000 – 1476 d.C.)",
+    "tecnica": "Cerámica · 29 × 22 cm",
+    "categoria": "Arte prehispánico",
+    "descripcion": "Escultura antropomorfa femenina vinculada a un contexto ritual.",
+    "autorBio": "Los cuchimilcos son figuras de arcilla con los brazos abiertos, propias de la cultura Chancay. Se colocaban en las tumbas, a menudo en parejas de hombre y mujer, y eran vestidos con textiles.",
+    "curiosidades": [
+      "Se les llama «guardianes»: sus brazos abiertos alejarían las malas energías del difunto.",
+      "Suelen tener ojos muy abiertos, como de sorpresa, y una máscara pintada alrededor de los ojos.",
+      "En una misma tumba se han hallado varios cuchimilcos juntos."
+    ],
+    "pregunta": {
+      "texto": "¿Dónde se colocaban normalmente los cuchimilcos?",
+      "opciones": [
+        "En los templos del Sol",
+        "En las tumbas",
+        "En las puertas de las casas",
+        "En los campos de cultivo"
+      ],
+      "correcta": 1,
+      "explicacion": "Eran figuras funerarias: acompañaban al difunto, muchas veces en parejas."
+    },
+    "tipo": "modelo",
+    "foto": "/static/assets/fotos-piezas/cuchimilco-claro.png",
+    "marcador": "/static/assets/marcadores/pieza-05.png",
+    "altura": 0.9,
+    "montaje": "mesa",
+    "modelo": "/static/assets/models/cuchimilco-claro/cuchimilco-claro.glb"
+  },
+  {
+    "id": "cuchimilco2",
+    "nombre": "Cuchimilco",
+    "autor": "Cultura Chancay",
+    "anio": "Intermedio tardío (1000 – 1476 d.C.)",
+    "tecnica": "Cerámica",
+    "categoria": "Arte prehispánico",
+    "descripcion": "Figura antropomorfa de brazos alzados y tocado alto, asociada a la fertilidad y al mundo funerario.",
+    "autorBio": "Los cuchimilcos se hallan en parejas masculina y femenina, por lo que se piensa que estaban ligados a la vida después de la muerte y a la fertilidad.",
+    "curiosidades": [
+      "La mascota de los Juegos Panamericanos Lima 2019, «Milco», se inspiró en un cuchimilco.",
+      "Su postura de brazos abiertos se interpreta como un gesto de bienvenida y protección.",
+      "Se diferencian de las «muñecas funerarias» Chancay, hechas de tela, que cumplían otra función."
+    ],
+    "pregunta": {
+      "texto": "¿Cómo se llamó la mascota de Lima 2019 inspirada en los cuchimilcos?",
+      "opciones": [
+        "Milco",
+        "Chanqui",
+        "Inti",
+        "Cuchi"
+      ],
+      "correcta": 0,
+      "explicacion": "Milco, la mascota de los Panamericanos, tomó su forma de estas figuras Chancay."
+    },
+    "tipo": "modelo",
+    "foto": "/static/assets/fotos-piezas/cuchimilco-oscuro.png",
+    "marcador": "/static/assets/marcadores/pieza-06.png",
+    "altura": 1.1,
+    "montaje": "mesa",
+    "modelo": "/static/assets/models/cuchimilco-oscuro/cuchimilco-oscuro.glb"
+  },
+  {
+    "id": "reloj",
+    "nombre": "Reloj de pie con péndulo",
+    "autor": "Gebr. Eppner, Berlín",
+    "anio": "1890",
+    "tecnica": "Obsequio del Sr. Ernesto Malinowski",
+    "categoria": "Patrimonio científico",
+    "descripcion": "Reloj de base rectangular sobre cuatro patas, con mampara de vidrio y remate en arco de medio punto. En su interior, un mecanismo de sincronización con tres pesas.",
+    "autorBio": "Lo donó Ernesto Malinowski (1818–1899), ingeniero polaco que construyó el Ferrocarril Central del Perú, en su tiempo el ferrocarril más alto del mundo. Fue también uno de los impulsores de la formación de ingenieros en el país.",
+    "curiosidades": [
+      "Una placa en la base dice «Obsequio del Sr. Ernesto Malinowski, 1890».",
+      "El Ferrocarril Central, de Malinowski, cruza los Andes a más de 4 700 m de altura.",
+      "Malinowski y Eduardo de Habich, fundador de la UNI, eran ambos ingenieros polacos."
+    ],
+    "pregunta": {
+      "texto": "¿Qué gran obra construyó Ernesto Malinowski, donante de este reloj?",
+      "opciones": [
+        "El Puente de Piedra",
+        "El Ferrocarril Central",
+        "La Plaza San Martín",
+        "El Canal de Panamá"
+      ],
+      "correcta": 1,
+      "explicacion": "Diseñó y dirigió el Ferrocarril Central (Lima – La Oroya), una hazaña de ingeniería en los Andes."
+    },
+    "tipo": "modelo",
+    "foto": "/static/assets/fotos-piezas/reloj-de-pie.png",
+    "marcador": "/static/assets/marcadores/pieza-07.png",
+    "altura": 1.3,
+    "montaje": "mesa",
+    "modelo": "/static/assets/models/reloj-de-pie/reloj-de-pie.glb"
+  },
+  {
+    "id": "telefono",
+    "nombre": "Teléfono",
+    "autor": "L. M. Ericsson & Co., Estocolmo",
+    "anio": "ca. 1890 – 1910",
+    "tecnica": "Hierro fundido y latón",
+    "categoria": "Patrimonio científico",
+    "descripcion": "Teléfono Ericsson modelo «esqueleto» con manivela, de base de hierro fundido y componentes de latón.",
+    "autorBio": "Lars Magnus Ericsson abrió en 1876 un pequeño taller en Estocolmo para reparar telégrafos. De ahí nació la empresa Ericsson. Él mismo diseñó este modelo, presentado en 1892.",
+    "curiosidades": [
+      "Las patas curvas no son solo decoración: son los imanes del generador que hace sonar el timbre al girar la manivela.",
+      "Fue de los primeros teléfonos con el auricular horizontal sobre la base, como los de casa del siglo XX.",
+      "En sueco lo apodaron «Taxen», que significa perro salchicha."
+    ],
+    "pregunta": {
+      "texto": "¿Para qué servía la manivela de este teléfono?",
+      "opciones": [
+        "Para marcar el número",
+        "Para subir el volumen",
+        "Para generar la señal que hacía sonar el timbre",
+        "Para cargar la batería"
+      ],
+      "correcta": 2,
+      "explicacion": "Al girarla, un generador con imanes producía la corriente que llamaba a la operadora o al otro teléfono."
+    },
+    "tipo": "modelo",
+    "foto": "/static/assets/fotos-piezas/telefono-ericsson.png",
+    "marcador": "/static/assets/marcadores/pieza-08.png",
+    "altura": 0.9,
+    "montaje": "mesa",
+    "modelo": "/static/assets/models/telefono-ericsson/telefono-ericsson.glb",
+    "giro": -90
+  },
+  {
+    "id": "habich",
+    "nombre": "Eduardo de Habich",
+    "autor": "Luis Astete y Concha (Lima, 1867 – 1914)",
+    "anio": "1914",
+    "tecnica": "Óleo sobre lienzo · 136 × 96 cm",
+    "categoria": "Pintura",
+    "descripcion": "Retrato del ingeniero Eduardo J. de Habich, director fundador de la Escuela de Ingenieros, hoy Universidad Nacional de Ingeniería.",
+    "autorBio": "Eduardo de Habich (Varsovia, 1835 – Lima, 1909) fue un ingeniero y matemático polaco. Llegó al Perú en 1869 y en 1876 fundó la Escuela Especial de Ingenieros de Construcciones Civiles y de Minas, de la que fue el primer director.",
+    "curiosidades": [
+      "La placa del marco dice: «Ingeniero Eduardo J. de Habich, director fundador de la Escuela».",
+      "Desde 1869 buscó en Europa programas, profesores y equipos de laboratorio para la futura escuela.",
+      "El museo donde está este cuadro lleva su nombre: Museo de Artes y Ciencias Eduardo de Habich."
+    ],
+    "pregunta": {
+      "texto": "¿En qué año fundó Eduardo de Habich la Escuela de Ingenieros (hoy UNI)?",
+      "opciones": [
+        "1821",
+        "1876",
+        "1909",
+        "1946"
+      ],
+      "correcta": 1,
+      "explicacion": "La Escuela se creó en 1876; en 2026 la UNI celebra 150 años."
+    },
+    "tipo": "cuadro",
+    "foto": "/static/assets/fotos-piezas/retrato-habich.jpg",
+    "marcador": "/static/assets/marcadores/pieza-09.png",
+    "altura": 1.1,
+    "montaje": "mesa"
+  }
+]

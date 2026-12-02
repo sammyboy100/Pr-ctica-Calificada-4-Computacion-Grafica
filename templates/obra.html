@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block titulo %}{{ p.nombre }} · Museo Virtual UNI{% endblock %}
+{% block clase %}pagina obra{% endblock %}
+{% block head %}
+<script>window.OBRA = {{ p|tojson }};</script>
+<script src="{{ url_for('static', filename='visor.js') }}" type="module"></script>
+{% endblock %}
+{% block cuerpo %}
+<header class="barra barra-compacta">
+  <a href="/coleccion" class="hud-btn" aria-label="Volver a la colección">←</a>
+  <span class="sobretitulo">Obra {{ '%02d' % n }} de {{ total }}</span>
+  <img src="{{ url_for('static', filename='img/logo-museo.png') }}" alt="" class="logo-museo logo-chico">
+</header>
+
+<main class="obra-layout">
+  <section class="escenario">
+    <div id="lienzo" class="lienzo" aria-label="Vista 3D: arrastra para girar"></div>
+    <p class="ayuda-gesto">Arrastra para girar · rueda o pellizca para acercar</p>
+    <div class="controles controles-visor">
+      <button data-accion="izq" aria-label="Girar a la izquierda">⟲</button>
+      <button data-accion="menos" aria-label="Alejar">−</button>
+      <button data-accion="auto" aria-label="Giro automático" class="activo">▶</button>
+      <button data-accion="mas" aria-label="Acercar">+</button>
+      <button data-accion="der" aria-label="Girar a la derecha">⟳</button>
+    </div>
+    {% if p.tipo == 'foto' %}
+    <p class="nota-modelo">Vista fotográfica · el modelo 3D de esta obra está en preparación.</p>
+    {% endif %}
+  </section>
+
+  <section class="info">
+    <p class="sobretitulo">{{ p.categoria }}</p>
+    <h1>{{ p.nombre }}</h1>
+    <p class="meta">{{ p.autor }}{% if p.anio %} · {{ p.anio }}{% endif %}</p>
+    <p class="tec">{{ p.tecnica }}</p>
+    <p>{{ p.descripcion }}</p>
+
+    <h2>Contexto</h2>
+    <p>{{ p.autorBio }}</p>
+
+    <h2>¿Sabías que…?</h2>
+    <ul class="datos">
+      {% for c in p.curiosidades %}<li>{{ c }}</li>{% endfor %}
+    </ul>
+
+    {% if p.pregunta %}
+    <h2>Pon a prueba lo que aprendiste</h2>
+    <div class="quiz-inline" id="quiz-inline">
+      <p><b>{{ p.pregunta.texto }}</b></p>
+      <div class="quiz-opciones">
+        {% for op in p.pregunta.opciones %}
+        <button class="opcion" data-k="{{ loop.index0 }}">{{ op }}</button>
+        {% endfor %}
+      </div>
+      <p class="quiz-explicacion" id="quiz-exp"></p>
+    </div>
+    {% endif %}
+
+    <nav class="nav-obras">
+      {% if n > 1 %}<a class="btn" href="/obra/{{ n - 1 }}">← Anterior</a>{% else %}<span></span>{% endif %}
+      {% if n < total %}<a class="btn" href="/obra/{{ n + 1 }}">Siguiente →</a>{% endif %}
+    </nav>
+  </section>
+</main>
+{% endblock %}

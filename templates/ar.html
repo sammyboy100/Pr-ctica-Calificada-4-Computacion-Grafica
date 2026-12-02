@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% block titulo %}Recorrido AR · Museo Virtual UNI{% endblock %}
+{% block clase %}modo-ar{% endblock %}
+{% block head %}
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<script src="{{ url_for('static', filename='libs/mindar/mindar-image-three.prod.js') }}"></script>
+<script src="{{ url_for('static', filename='museo.js') }}" type="module"></script>
+{% endblock %}
+{% block cuerpo %}
+<div id="ar"></div>
+
+<!-- Marco de escaneo -->
+<div id="visor" class="visor oculto" aria-hidden="true">
+  <span></span><span></span><span></span><span></span>
+  <p>Encuadra una ficha del museo</p>
+</div>
+
+<!-- Barra superior -->
+<header class="hud">
+  <a href="/" class="hud-btn" aria-label="Volver al inicio">←</a>
+  <div class="hud-centro">
+    <span id="hud-modo" class="hud-modo">Recorrido</span>
+  </div>
+  <button id="btn-pasaporte" class="hud-btn hud-puntos oculto" aria-label="Pasaporte">
+    <span id="hud-puntos">0</span> pts · <span id="hud-sellos">0</span>/9
+  </button>
+</header>
+
+<canvas id="trazo" class="trazo"></canvas>
+<div id="flash" class="flash"></div>
+<div id="banner" class="banner"></div>
+<div id="reto" class="reto oculto"></div>
+<div id="cargando" class="aviso">Cargando colección…</div>
+<div id="error" class="aviso oculto"></div>
+<div id="toast" class="toast"></div>
+
+<!-- Controles de giro y zoom (mouse o dedo) -->
+<div id="controles" class="controles oculto">
+  <button data-accion="izq" aria-label="Girar a la izquierda">⟲</button>
+  <button data-accion="menos" aria-label="Alejar">−</button>
+  <button data-accion="reset" aria-label="Reiniciar">◎</button>
+  <button data-accion="mas" aria-label="Acercar">+</button>
+  <button data-accion="der" aria-label="Girar a la derecha">⟳</button>
+  <button data-accion="montaje" aria-label="Cambiar orientación (mesa / de pie)" title="Orientación: automática / mesa / de pie">⇅</button>
+</div>
+
+<!-- Cédula -->
+<aside id="ficha" class="ficha">
+  <button id="ficha-tirador" class="ficha-tirador" aria-label="Ver más"></button>
+  <p id="ficha-num" class="sobretitulo"></p>
+  <h2 id="ficha-nombre"></h2>
+  <p id="ficha-meta" class="meta"></p>
+  <div id="ficha-mas" class="ficha-mas">
+    <nav class="pestanas" role="tablist">
+      <button class="activa" data-tab="obra">Obra</button>
+      <button data-tab="contexto">Contexto</button>
+      <button data-tab="datos">¿Sabías que…?</button>
+    </nav>
+    <div class="tab activa" data-tab="obra">
+      <p id="ficha-tec" class="tec"></p>
+      <p id="ficha-desc"></p>
+    </div>
+    <div class="tab" data-tab="contexto"><p id="ficha-bio"></p></div>
+    <div class="tab" data-tab="datos"><ul id="ficha-datos"></ul></div>
+    <a id="ficha-3d" class="btn btn-mini" href="#">Ver en 3D a pantalla completa</a>
+  </div>
+  <button id="ficha-toggle" class="ficha-toggle">Saber más ▴</button>
+</aside>
+
+<!-- Pregunta del minijuego -->
+<div id="quiz" class="modal oculto" role="dialog" aria-modal="true">
+  <div class="modal-caja">
+    <p class="sobretitulo">Pregunta · <span id="quiz-obra"></span></p>
+    <h3 id="quiz-texto"></h3>
+    <div id="quiz-opciones" class="quiz-opciones"></div>
+    <p id="quiz-explicacion" class="quiz-explicacion"></p>
+    <button id="quiz-seguir" class="btn btn-primario oculto">Continuar</button>
+  </div>
+</div>
+
+<!-- Pasaporte -->
+<div id="pasaporte" class="modal oculto" role="dialog" aria-modal="true">
+  <div class="modal-caja">
+    <p class="sobretitulo">Limpia la obra</p>
+    <h3>Pasaporte del museo</h3>
+    <p class="meta"><b id="pas-puntos">0</b> puntos · <b id="pas-sellos">0</b> de 9 obras</p>
+    <ul id="pas-lista" class="pas-lista"></ul>
+    <div class="fila-botones">
+      <button id="pas-cerrar" class="btn btn-primario">Seguir jugando</button>
+      <button id="pas-reiniciar" class="btn">Reiniciar partida</button>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block titulo %}Fichas · Museo Virtual UNI{% endblock %}
+{% block cuerpo %}
+<header class="barra barra-compacta">
+  <a href="/" class="hud-btn" aria-label="Inicio">←</a>
+  <span class="sobretitulo">Fichas para realidad aumentada</span>
+  <img src="{{ url_for('static', filename='img/logo-museo.png') }}" alt="" class="logo-museo logo-chico">
+</header>
+<main class="contenedor">
+  <h1>Fichas del museo</h1>
+  <p class="lead">Cada ficha activa una obra. Funcionan igual a color o en blanco y negro.</p>
+
+  <div class="descargas no-imprimir">
+    <a class="btn btn-primario" href="/static/assets/marcadores/fichas-museo-uni-color.pdf" download>⤓ Todas a color (PDF)</a>
+    <a class="btn" href="/static/assets/marcadores/fichas-museo-uni-bn.pdf" download>⤓ Todas en B/N (PDF)</a>
+    <a class="btn" href="/ar">◎ Abrir el recorrido AR</a>
+  </div>
+
+  <details class="consejo no-imprimir">
+    <summary>Consejos para la demo</summary>
+    <ul>
+      <li><b>Con dos celulares:</b> en uno abre «Mostrar» (pantalla completa, brillo alto) y con el otro abre el recorrido AR.</li>
+      <li><b>Impresas:</b> en A4 o A5, sin escalar, en papel mate para evitar reflejos.</li>
+      <li>Apunta de frente o con poca inclinación, a unos 20–40 cm, con buena luz.</li>
+    </ul>
+  </details>
+
+  <div class="grilla-fichas">
+    {% for p in piezas %}
+    {% set n = '%02d' % loop.index %}
+    <figure class="ficha-item">
+      <a href="/ficha/{{ loop.index }}"><img src="/static/assets/marcadores/color/pieza-{{ n }}.png" alt="Ficha {{ n }} · {{ p.nombre }}" loading="lazy"></a>
+      <figcaption>
+        <span>N.º {{ n }} · {{ p.nombre }}</span>
+        <span class="botones-ficha no-imprimir">
+          <a href="/ficha/{{ loop.index }}" class="btn btn-mini btn-primario">Mostrar</a>
+          <a href="/static/assets/marcadores/color/pieza-{{ n }}.png" download="ficha-{{ n }}-color.png" class="btn btn-mini">Color</a>
+          <a href="/static/assets/marcadores/bn/pieza-{{ n }}.png" download="ficha-{{ n }}-bn.png" class="btn btn-mini">B/N</a>
+        </span>
+      </figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</main>
+{% endblock %}
