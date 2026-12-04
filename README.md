@@ -167,7 +167,6 @@ static/
     targets/museo.mind   marcadores compilados para MindAR
   libs/                  MindAR y Three.js (del repositorio base)
 herramientas/            scripts para regenerar fichas, recortes, modelos y marcadores
-presentacion/            presentación en Manim (HTML, PPTX, PDF y código fuente)
 ```
 
 ---
